@@ -1,1 +1,1 @@
-![](manuel-qualite/Images/IMG_20161121_140150.jpg)
+![](https://github.com/cedric-demongivert/manuel-qualite/blob/master/Images/IMG_20161121_140150.jpg?raw=true)
