@@ -1,0 +1,1 @@
+![](https://github.com/cedric-demongivert/manuel-qualite/blob/master/Images/IMG_20161121_153937.jpg?raw=true)
