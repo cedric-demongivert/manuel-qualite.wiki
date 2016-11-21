@@ -1,0 +1,1 @@
+![](manuel-qualite/Images/IMG_20161121_140150.jpg)
