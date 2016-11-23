@@ -12,3 +12,4 @@
 8. [Toolchain](https://github.com/cedric-demongivert/manuel-qualite/blob/master/Images/ToolChain.jpg)
 9. [Rôles](https://github.com/cedric-demongivert/manuel-qualite/blob/master/Images/Roles.jpg)
 10. [Organigramme](https://github.com/cedric-demongivert/manuel-qualite/blob/master/Images/Organigramme.jpg)
+11. [Quelques templates](https://github.com/cedric-demongivert/manuel-qualite/blob/master/Images/Templates.jpg)
